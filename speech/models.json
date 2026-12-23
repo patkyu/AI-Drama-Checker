@@ -1,0 +1,28 @@
+{
+ "filipino": {
+  "config.json": null,
+  "generation_config.json": null,
+  "preprocessor_config.json": null,
+  "tokenizer.json": null,
+  "tokenizer_config.json": null,
+  "onnx/encoder_model_q4.onnx": {
+   "size": 66125142,
+   "parts": [
+    "en00.bin",
+    "en01.bin",
+    "en02.bin"
+   ]
+  },
+  "onnx/decoder_model_merged_quantized.onnx": {
+   "size": 155210862,
+   "parts": [
+    "de00.bin",
+    "de01.bin",
+    "de02.bin",
+    "de03.bin",
+    "de04.bin",
+    "de05.bin"
+   ]
+  }
+ }
+}

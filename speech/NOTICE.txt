@@ -1,0 +1,6 @@
+Filipino speech model: sapinsapin/whisper-small-pld-fil (Apache-2.0), fine-tuned from openai/whisper-small.
+ONNX export: internetoftim/whisper-small-pld-fil-ONNX (MIT).
+Changes made here: cache_position is computed inside the decoder, the output layer uses the quantized embedding, and files are split into parts.
+transformers.min.js: Hugging Face Transformers.js 4.3.2 (Apache-2.0). ort-wasm files: ONNX Runtime Web (MIT).
+Lip sync (lips folder): lips.bin and sound.bin are SyncNet by Joon Son Chung (MIT), converted to ONNX with 8-bit weights and 2D layers.
+face.bin: YuNet from OpenCV Zoo (MIT). voice.bin: Silero VAD (MIT). The .bin files are ONNX models.
